@@ -23,4 +23,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Vision-APK
-          path: project/app/build/outputs/apk/debug/a
+          path: project/app/build/outputs/apk/debug/*.apk
